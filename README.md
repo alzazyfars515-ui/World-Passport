@@ -42,7 +42,9 @@ See `pubspec.yaml` for constraints and `pubspec.lock` for resolved versions:
 - Online country data, flag images and map tiles require internet access.
 
 ## Screenshots
-Before publishing the repository, add actual screen captures from the verified app to `docs/screenshots/` and link them here (login, home, details, passport, quiz). Do not substitute mockups for actual captures.
+| Login Screen | Home Screen |
+| --- | --- |
+| <img src="docs/screenshots/login.webp" alt="Login screen" width="270"> | <img src="docs/screenshots/home.webp" alt="Home screen with world map" width="270"> |
 
 ## Run and verify
 Use the Flutter SDK compatible with the version constraints in pubspec.yaml.
@@ -55,7 +57,7 @@ flutter run -d chrome
 flutter build apk --release
 ```
 
-The APK will be at `build/app/outputs/flutter-apk/app-release.apk`. Attach that newly built APK to a GitHub Release for submission.
+The APK will be at `build/app/outputs/flutter-apk/app-release.apk`. Download the published Android APK from [GitHub Releases](https://github.com/alzazyfars515-ui/World-Passport/releases).
 
 ## Submission
 Use a public GitHub repository, meaningful commits, screenshots from the final build, and a verified release APK. Do not commit signing credentials, local properties, generated caches or build directories. Before making the repo public, review image attribution and applicable licenses.
